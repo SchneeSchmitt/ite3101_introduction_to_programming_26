@@ -1,5 +1,7 @@
-# Print out the types of an integer, a float,
-# and a string on separate lines below.
-print(type(4))
-print(type(4.0))
-print(type("4"))
+def shut_down(s):
+    if s == "yes":
+        return "Shutting down"
+    elif s == "no":
+        return "Shutdown aborted"
+    else:
+        return "Sorry"
