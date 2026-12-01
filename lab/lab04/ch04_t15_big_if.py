@@ -1,12 +1,12 @@
 # Complete the if and elif statements!
 def grade_converter(grade: int) -> str:
-    if None:
+    if grade >= 90:
         return "A"
-    elif None:
+    elif grade >= 80 and grade <= 89:
         return "B"
-    elif None:
+    elif grade >= 70 and grade <= 79:
         return "C"
-    elif None:
+    elif grade >= 65 and grade <= 69:
         return "D"
     else:
         return "F"
