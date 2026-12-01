@@ -1,3 +1,6 @@
-# Print the concatenation of "Spam and eggs" on line 3!
+"""Assign the string "Ping!" to
+the variable the_machine_goes on
+line 5, then print it out on line 6!"""
 
-print("Spam " + "and " + "eggs")
+the_machine_goes = "Ping!"
+print(the_machine_goes)
